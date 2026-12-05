@@ -1,7 +1,9 @@
-import ChangeCircleOutlinedIcon from "@mui/icons-material/ChangeCircleOutlined";
-import DeleteOutlineOutlinedIcon from "@mui/icons-material/DeleteOutlineOutlined";
-import HelpOutlineOutlinedIcon from "@mui/icons-material/HelpOutlineOutlined";
-import ModeEditOutlineOutlinedIcon from "@mui/icons-material/ModeEditOutlineOutlined";
+import {
+  ChangeCircleOutlined as ChangeCircleOutlinedIcon,
+  DeleteOutlineOutlined as DeleteOutlineOutlinedIcon,
+  HelpOutlineOutlined as HelpOutlineOutlinedIcon,
+  ModeEditOutlineOutlined as ModeEditOutlineOutlinedIcon
+} from "@mui/icons-material";
 import { Button, Tooltip } from "@mui/material";
 import Dialog from "@mui/material/Dialog";
 import DialogActions from "@mui/material/DialogActions";
