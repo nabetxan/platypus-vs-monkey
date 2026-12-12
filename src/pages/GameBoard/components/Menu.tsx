@@ -122,7 +122,7 @@ const Menu: React.FC<{
                       onChange={(e) => {
                         handlePlayerNameChange(e.target.value, p);
                       }}
-                      className="border rounded p-2"
+                      className="border border-gray-200 rounded-sm p-2"
                     ></input>
                   </div>
                 );

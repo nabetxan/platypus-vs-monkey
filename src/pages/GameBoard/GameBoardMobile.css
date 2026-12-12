@@ -79,15 +79,6 @@
     z-index: 10;
   }
 
-  @keyframes confetti-fall {
-    0% {
-      transform: translateY(-100%);
-    }
-    100% {
-      transform: translateY(2100%);
-    }
-  }
-
   .confetti {
     position: absolute;
     width: 6px;
@@ -282,18 +273,6 @@
   #how-to-play-dialog-title {
     line-height: 2.5rem;
   }
-
-  @keyframes fadeInUp {
-    0% {
-      transform: translateY(10%);
-      opacity: 0;
-    }
-
-    100% {
-      transform: translateY(0%);
-      opacity: 1;
-    }
-  }
 }
 
 #icon {
@@ -310,4 +289,25 @@
 
 #player-name-edit input {
   width: 80%;
+}
+
+@keyframes confetti-fall {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(2100%);
+  }
+}
+
+@keyframes fadeInUp {
+  0% {
+    transform: translateY(10%);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateY(0%);
+    opacity: 1;
+  }
 }
