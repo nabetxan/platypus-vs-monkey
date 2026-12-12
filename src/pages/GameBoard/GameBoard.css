@@ -83,15 +83,6 @@
     z-index: 10;
   }
 
-  @keyframes confetti-fall {
-    0% {
-      transform: translateY(-100%);
-    }
-    100% {
-      transform: translateY(2100%);
-    }
-  }
-
   .confetti {
     position: absolute;
     width: 6px;
@@ -262,18 +253,6 @@
     font-size: 30px;
     margin-bottom: 0.75rem;
   }
-
-  @keyframes fadeInUp {
-    0% {
-      transform: translateY(10%);
-      opacity: 0;
-    }
-
-    100% {
-      transform: translateY(0%);
-      opacity: 1;
-    }
-  }
 }
 
 #icon {
@@ -285,4 +264,25 @@
   justify-content: center;
   align-content: center;
   align-items: flex-end;
+}
+
+@keyframes confetti-fall {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(2100%);
+  }
+}
+
+@keyframes fadeInUp {
+  0% {
+    transform: translateY(10%);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateY(0%);
+    opacity: 1;
+  }
 }
